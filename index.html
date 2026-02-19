@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Restaurant System</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+<h2>🍽 PRO Restaurant Ordering</h2>
+
+<div class="food-item"><label>Pizza ($10)</label><input type="number" min="0" value="0" id="pizza"></div>
+<div class="food-item"><label>Burger ($7)</label><input type="number" min="0" value="0" id="burger"></div>
+<div class="food-item"><label>Pilau ($5)</label><input type="number" min="0" value="0" id="pilau"></div>
+<div class="food-item"><label>Chips ($4)</label><input type="number" min="0" value="0" id="chips"></div>
+
+<select id="waiter">
+<option value="">Select Waiter</option>
+<option value="john">John</option>
+<option value="dina">Dina</option>
+<option value="janety">Janety</option>
+</select>
+
+<select id="payment">
+<option value="">Select Payment Method</option>
+<option value="Cash">Cash</option>
+<option value="Card">Card</option>
+<option value="Mobile Money">Mobile Money</option>
+</select>
+
+<button onclick="placeOrder()">Place Order</button>
+<button class="secondary" onclick="printReceipt()">Print Receipt</button>
+<button class="secondary" onclick="downloadPDF()">Download PDF</button>
+<button class="danger" onclick="clearHistory()">Clear History</button>
+
+<div class="section" id="receipt"></div>
+
+<div class="section">
+<strong>📊 Sales Dashboard</strong>
+<div id="dashboard"></div>
+</div>
+
+<div class="section">
+<strong>📜 Order History</strong>
+<div id="historyList"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
